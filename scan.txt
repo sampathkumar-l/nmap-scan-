@@ -1,0 +1,25 @@
+# Nmap 7.95 scan initiated Tue Dec  9 01:43:13 2025 as: /usr/lib/nmap/nmap --privileged -sS -oN scan.txt 10.222.218.0/24
+Nmap scan report for 10.222.218.20
+Host is up (0.00025s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+1309/tcp open  jtag-server
+3580/tcp open  nati-svrloc
+MAC Address: E8:65:38:BC:9A:39 (Cloud Network Technology Singapore PTE.)
+
+Nmap scan report for 10.222.218.131
+Host is up (0.0064s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 0E:43:01:54:1D:C9 (Unknown)
+
+Nmap scan report for 10.222.218.157
+Host is up (0.0000070s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+9200/tcp open  wap-wsp
+
+# Nmap done at Tue Dec  9 01:43:21 2025 -- 256 IP addresses (3 hosts up) scanned in 8.52 seconds
